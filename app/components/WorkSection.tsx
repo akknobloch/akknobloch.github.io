@@ -83,17 +83,23 @@ export default function WorkSection({
         {customContent ? (
           customContent
         ) : showImage ? (
-          <div className="relative flex-1 min-h-0 w-full pr-[32px]">
-            <img 
-              src={imageSrc || "/assets/peak-coach/promo-image.svg"} 
-              alt={`${title} promo`} 
-              className={`absolute inset-0 w-full h-full object-cover ${
-                fixedHeight 
-                  ? 'object-center' 
-                  : 'object-center lg:object-left'
-              }`}
-            />
-          </div>
+          fixedHeight ? (
+            <div className="relative flex-1 min-h-0 w-full overflow-hidden">
+              <img 
+                src={imageSrc || "/assets/peak-coach/promo-image.svg"} 
+                alt={`${title} promo`} 
+                className="absolute left-1/2 bottom-0 -translate-x-1/2 translate-y-[68%] w-[92%] h-auto max-h-none drop-shadow-md"
+              />
+            </div>
+          ) : (
+            <div className="relative flex-1 min-h-0 w-full pr-[32px]">
+              <img 
+                src={imageSrc || "/assets/peak-coach/promo-image.svg"} 
+                alt={`${title} promo`} 
+                className="absolute inset-0 w-full h-full object-cover object-center lg:object-left"
+              />
+            </div>
+          )
         ) : null}
       </>
     </div>
