@@ -46,12 +46,12 @@ export default function WorkSection({
 
   return (
     <div 
-      className={`box-border flex flex-col gap-4 items-start justify-start pl-[32px] pt-[32px] pb-[32px] relative rounded-[32px] overflow-hidden h-full min-h-[250px]
+      className={`box-border flex flex-col gap-3 items-start justify-start pl-[32px] pt-[24px] pb-[24px] lg:pt-[28px] lg:pb-[28px] relative rounded-[32px] overflow-hidden h-full min-h-[250px] lg:min-h-0
         ${workUrl ? 'cursor-pointer' : ''}`}
       style={{ background: backgroundStyle }}
       onClick={handleCardClick}
     >
-      <div className="flex flex-col gap-2 w-full pr-[32px]">
+      <div className="flex flex-col gap-2 w-full pr-[32px] shrink-0">
         <div className="flex items-center justify-between w-full">
           <h2 className="font-graphik font-medium leading-[0] not-italic relative shrink-0 text-[24px] text-black tracking-[-0.36px] m-0">
             <span className="leading-[32px]">{title}</span>
@@ -73,7 +73,7 @@ export default function WorkSection({
         {(subtitle || description) && (
           <div className="font-graphik font-normal leading-[0] not-italic relative shrink-0 text-[16px] text-[#595959] tracking-[-0.24px] w-full">
             <p className="leading-[24px]">{subtitle || description}</p>
-            <div className="w-full h-px bg-[#DDDDDD] mt-6"></div>
+            <div className="w-full h-px bg-[#DDDDDD] mt-3 lg:mt-4"></div>
           </div>
         )}
       </div>
@@ -83,20 +83,16 @@ export default function WorkSection({
         {customContent ? (
           customContent
         ) : showImage ? (
-          <div className="flex">
-            <div className={`absolute ${
-              fixedHeight ? '' : 'lg:justify-start'
-            }`}>
-              <img 
-                src={imageSrc || "/assets/peak-coach/promo-image.svg"} 
-                alt={`${title} promo`} 
-                className={`w-full object-cover ${
-                  fixedHeight 
-                    ? 'h-full object-center pr-[32px]' 
-                    : 'h-[300px] object-center lg:object-left'
-                }`}
-              />
-            </div>
+          <div className="relative flex-1 min-h-0 w-full pr-[32px]">
+            <img 
+              src={imageSrc || "/assets/peak-coach/promo-image.svg"} 
+              alt={`${title} promo`} 
+              className={`absolute inset-0 w-full h-full object-cover ${
+                fixedHeight 
+                  ? 'object-center' 
+                  : 'object-center lg:object-left'
+              }`}
+            />
           </div>
         ) : null}
       </>

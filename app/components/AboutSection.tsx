@@ -65,7 +65,7 @@ export default function AboutSection() {
 
   return (
     <div 
-      className="bg-[#f7f7f9] box-border flex flex-col gap-4 items-center justify-start overflow-clip pt-[32px] px-[32px] relative rounded-[32px] h-full min-h-[250px] w-full"
+      className="bg-[#f7f7f9] box-border flex flex-col gap-4 items-center justify-start overflow-clip pt-[32px] px-[32px] relative rounded-[32px] h-full min-h-[250px] lg:min-h-0 w-full"
     >
       <div 
         className="flex flex-col gap-6 w-full"
@@ -106,18 +106,31 @@ export default function AboutSection() {
         </svg>
       </div>
 
-      {/* GolfDashboard - responsive positioning and animation */}
-      <div className="lg:absolute lg:bottom-0 lg:left-0 lg:right-0 group">
-        <div 
-          className={`relative w-full transition-all duration-500 ease-in-out overflow-visible cursor-pointer lg:cursor-default ${isExpanded ? 'h-[600px]' : 'h-[200px]'} ${isHovered ? 'lg:h-[650px]' : 'lg:h-[200px]'}`}
-          onClick={handleClick}
-          onMouseEnter={handleMouseEnter}
-          onMouseLeave={handleMouseLeave}
+      {/* Golf phone: soft peek at rest, rises + expands on hover. Gradient fade makes the crop feel intentional. */}
+      <div
+        className="flex-1 min-h-[180px] lg:min-h-0 w-full relative overflow-hidden cursor-pointer lg:cursor-default"
+        onClick={handleClick}
+        onMouseEnter={handleMouseEnter}
+        onMouseLeave={handleMouseLeave}
+      >
+        <div
+          className={`absolute inset-x-0 top-0 flex justify-center transition-transform duration-500 ease-out will-change-transform origin-top ${
+            isExpanded
+              ? 'scale-90 rotate-0 translate-y-0'
+              : isHovered
+                ? 'lg:scale-90 lg:rotate-0 lg:translate-y-0 scale-75 rotate-3 translate-y-4'
+                : 'scale-75 rotate-3 translate-y-4 lg:scale-[0.7] lg:rotate-3 lg:translate-y-6'
+          }`}
         >
-          <div className={`transition-transform duration-500 ease-in-out scale-100 rotate-3 ${isExpanded ? 'scale-75 rotate-0' : 'scale-100 rotate-3'} ${isHovered ? 'lg:scale-75 lg:rotate-0' : 'lg:scale-100 lg:rotate-3'}`}>
-            <GolfDashboard />
-          </div>
+          <GolfDashboard />
         </div>
+
+        {/* Soft fade so the phone never looks hard-clipped by the card edge */}
+        <div
+          className={`pointer-events-none absolute inset-x-0 bottom-0 h-1/2 bg-gradient-to-t from-[#f7f7f9] via-[#f7f7f9]/70 to-transparent transition-opacity duration-500 ${
+            isHovered || isExpanded ? 'opacity-0' : 'opacity-100'
+          }`}
+        />
       </div>
       
     </div>
