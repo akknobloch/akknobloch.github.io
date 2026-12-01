@@ -6,7 +6,7 @@ export default function PortfolioPage() {
   return (
     <>
       <Navigation activeTab="about" />
-      <main className="mx-auto grid max-w-6xl gap-6 px-5 pb-12 pt-32 sm:px-8 sm:pt-28 lg:grid-cols-2">
+      <main className="mx-auto grid max-w-6xl gap-6 px-5 pb-12 sm:px-8 lg:grid-cols-2">
         <AboutSection />
         <section aria-labelledby="featured-client" className="self-start rounded-[32px] bg-[#edf2ec] p-6 sm:p-8">
           <p className="mb-3 text-sm font-medium">Featured client website</p>

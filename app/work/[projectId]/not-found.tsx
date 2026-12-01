@@ -6,7 +6,7 @@ export default function NotFound() {
     <div className="bg-white min-h-screen">
       <Navigation activeTab="work" />
       
-      <div className="max-w-4xl mx-auto px-6 pt-32 pb-16 text-center">
+      <div className="max-w-4xl mx-auto px-6 pb-16 text-center">
         <h1 className="font-graphik text-[48px] font-semibold text-black mb-6 tracking-tight antialiased">
           Project Not Found
         </h1>

@@ -21,7 +21,7 @@ export default function ProjectDetail({ projectId }: ProjectDetailProps) {
       <Navigation activeTab="work" />
       
       {/* Main Content */}
-      <main className="max-w-4xl mx-auto px-5 pt-32 pb-16 sm:px-8 sm:pt-28">
+      <main className="max-w-4xl mx-auto px-5 pb-16 sm:px-8">
         {/* Project Title */}
         <h1 className="font-graphik text-4xl leading-tight sm:text-6xl font-medium text-black mb-6 tracking-tight antialiased">
           {project.title}
