@@ -14,7 +14,7 @@ export default function PortfolioPage() {
           <a href="https://anchoredpandb.com/">
             <img src="/assets/web-design/anchoredpandb.webp" alt="Visit the Anchored Plumbing & Backflow website" width="960" height="615" className="w-full rounded-2xl" />
           </a>
-          <p className="mt-5 leading-relaxed">For Clayton’s plumbing business, the website helps homeowners answer two questions quickly: does he handle this kind of job, and how do I reach him?</p>
+          <p className="mt-5 leading-relaxed">When someone needs a plumber, they usually have a specific job in mind. I made it easy to check what Clayton handles and call him right from the page.</p>
           <Link href="/web-design/#client-work" className="mt-5 inline-flex py-2 font-medium underline underline-offset-4">See more client websites</Link>
         </section>
       </main>

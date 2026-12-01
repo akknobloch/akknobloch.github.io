@@ -2,7 +2,7 @@ import type { Metadata } from 'next'
 import Navigation from '../components/Navigation'
 
 const title = 'Small Business Web Design in Peoria, IL | Austin Knobloch'
-const description = 'I design, build, and maintain websites for small businesses in the Peoria area. Explore local client websites and get in touch about your project.'
+const description = 'Need a new website or a refresh? I design websites for Peoria-area small businesses and help with hosting and updates. See examples of my work.'
 const url = 'https://aknobloch.com/web-design/'
 
 export const metadata: Metadata = {
@@ -40,11 +40,28 @@ export default function WebDesignPage() {
             Web design for small businesses in Peoria, Illinois
           </h1>
           <p className="mt-6 max-w-2xl text-lg leading-relaxed">
-            I build websites for business owners around Peoria. Whether you’re opening your doors or updating a site you’ve had for years, I’ll help customers see what you do, where you work, and how to reach you.
+            Need a website for a new business? Have one that’s a little out of date? I can help with either. You’ll work directly with me from the first conversation through launch.
           </p>
           <a href="#contact" className="mt-7 inline-block rounded-full bg-[#24372c] px-6 py-3 font-medium text-white hover:bg-black">Tell me about your project</a>
         </header>
-        <section aria-labelledby="client-work" className="py-12 sm:py-16">
+        <section aria-labelledby="services" className="py-10 sm:py-12">
+          <h2 id="services" className="mb-5 text-3xl font-medium tracking-tight">How I can help</h2>
+          <dl className="grid gap-5 md:grid-cols-3 md:gap-7">
+            <div>
+              <dt className="text-lg font-medium">New websites</dt>
+              <dd className="mt-1 leading-relaxed text-custom-text-muted">We’ll work out which pages you need. I’ll design and build a site that’s easy to use on a phone.</dd>
+            </div>
+            <div>
+              <dt className="text-lg font-medium">Website refreshes</dt>
+              <dd className="mt-1 leading-relaxed text-custom-text-muted">If you already have a site, we can keep what works and update the parts that no longer fit your business.</dd>
+            </div>
+            <div>
+              <dt className="text-lg font-medium">Hosting and updates</dt>
+              <dd className="mt-1 leading-relaxed text-custom-text-muted">I can host your site and help after launch when you need to change a service, swap photos, or add a page.</dd>
+            </div>
+          </dl>
+        </section>
+        <section aria-labelledby="client-work" className="border-t border-gray-200 py-10 sm:py-12">
           <h2 id="client-work" className="scroll-mt-32 mb-6 text-3xl font-medium tracking-tight">Local businesses I’ve designed for</h2>
           <div className="grid gap-7 md:grid-cols-3">
             {projects.map(project => (
@@ -59,9 +76,9 @@ export default function WebDesignPage() {
           </div>
         </section>
         <section id="contact" className="scroll-mt-32 rounded-[32px] bg-custom-gray p-7 sm:p-12">
-          <h2 className="text-3xl font-medium tracking-tight">What does your website need to do?</h2>
-          <p className="mt-4 max-w-2xl leading-relaxed">I can help plan the pages, design and build the site, and handle hosting and updates after launch. Send me your current website if you have one, and tell me what you’d like customers to find or do more easily.</p>
-          <a href="mailto:akknobloch3@gmail.com?subject=Website%20project" className="mt-5 inline-block font-medium underline underline-offset-4">Email Austin about a website</a>
+          <h2 className="text-3xl font-medium tracking-tight">What do you have in mind?</h2>
+          <p className="mt-4 max-w-2xl leading-relaxed">Tell me a little about your business and what you’d like help with. If you already have a website, send me the link so I can take a look.</p>
+          <a href="mailto:akknobloch3@gmail.com?subject=Website%20project" className="mt-5 inline-block font-medium underline underline-offset-4">Email me about your website</a>
         </section>
       </main>
     </>

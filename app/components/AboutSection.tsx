@@ -77,14 +77,14 @@ export default function AboutSection() {
         
         <div className="font-graphik font-normal leading-relaxed not-italic relative text-[#595959] text-base sm:text-lg tracking-[-0.27px] w-full">
           <p className="mb-2">
-            I design and build websites for small businesses around Peoria, Illinois. I work directly with owners to make their services easy to find, explain what makes their business worth calling, and give customers a clear way to get in touch.
+            I design and build websites for small businesses around Peoria, Illinois. My favorite part is figuring out what your customers come looking for and making that easy to find.
           </p>
           <Link href="/web-design/#contact" className="mb-5 mt-2 inline-flex rounded-full bg-[#24372c] px-5 py-3 font-medium text-white hover:bg-black">Tell me about your website</Link>
           <p className="mb-4">
             When I'm not designing, I'm outside with my family or getting a round of golf in.
           </p>
            <p className="mb-0 p-4 bg-blue-50 rounded-lg text-[#595959] text-sm border border-blue-200 leading-relaxed">
-             Take a look at a fun vibe coded project I built at the intersection of my two passions: 👨🏼‍💻 design and ⛳️ golf 
+             I built this scoreboard for our annual golf trip so we can look up scores from past years.
            </p>
         </div>
       </div>
