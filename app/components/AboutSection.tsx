@@ -72,19 +72,14 @@ export default function AboutSection() {
         className="flex flex-col gap-6 w-full"
       >
         <div className="font-graphik font-medium leading-[0] min-w-full not-italic relative shrink-0 text-[32px] text-black tracking-[-0.48px]">
-          <h1 className="leading-tight">A little about me</h1>
+          <h1 className="leading-tight">Hi, I’m Austin Knobloch</h1>
         </div>
         
         <div className="font-graphik font-normal leading-relaxed not-italic relative text-[#595959] text-base sm:text-lg tracking-[-0.27px] w-full">
           <p className="mb-2">
-            I'm a product designer obsessed with how digital experiences work. I download every interesting app (as long as my iPhone storage allows it) just to dissect and learn from their design choices.
+            I design and build websites for small businesses around Peoria, Illinois. I work directly with owners to make their services easy to find, explain what makes their business worth calling, and give customers a clear way to get in touch.
           </p>
-          <p className="mb-2">
-            My favorite part is building something that genuinely improves people's lives. Nothing beats hearing that your design saved someone time or reduced their stress.
-          </p>
-          <p className="mb-2">
-            I also <Link href="/web-design/" className="underline underline-offset-4 hover:text-black">design websites for small businesses around Peoria</Link>.
-          </p>
+          <Link href="/web-design/#contact" className="mb-5 mt-2 inline-flex rounded-full bg-[#24372c] px-5 py-3 font-medium text-white hover:bg-black">Tell me about your website</Link>
           <p className="mb-4">
             When I'm not designing, I'm outside with my family or getting a round of golf in.
           </p>

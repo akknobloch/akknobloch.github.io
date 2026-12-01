@@ -2,7 +2,6 @@ import Link from 'next/link'
 
 const tabs = [
   { id: 'about', label: 'About', href: '/' },
-  { id: 'work', label: 'Product Design', href: '/work/' },
   { id: 'web-design', label: 'Web Design', href: '/web-design/' },
 ]
 

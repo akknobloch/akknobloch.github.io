@@ -45,7 +45,7 @@ export default function WebDesignPage() {
           <a href="#contact" className="mt-7 inline-block rounded-full bg-[#24372c] px-6 py-3 font-medium text-white hover:bg-black">Tell me about your project</a>
         </header>
         <section aria-labelledby="client-work" className="py-12 sm:py-16">
-          <h2 id="client-work" className="mb-6 text-3xl font-medium tracking-tight">Local businesses I’ve designed for</h2>
+          <h2 id="client-work" className="scroll-mt-32 mb-6 text-3xl font-medium tracking-tight">Local businesses I’ve designed for</h2>
           <div className="grid gap-7 md:grid-cols-3">
             {projects.map(project => (
               <article key={project.domain}>
