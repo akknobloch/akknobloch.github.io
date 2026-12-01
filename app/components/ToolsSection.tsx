@@ -11,7 +11,7 @@ export default function ToolsSection() {
       </h2>
       
       <div className="flex flex-col gap-2.5 w-full flex-1 justify-center min-h-0">
-        <div className="bg-white box-border flex gap-1.5 items-center justify-between p-3 lg:p-2.5 relative rounded-[16px] lg:rounded-tl-[16px] lg:rounded-tr-none lg:rounded-bl-[16px] lg:rounded-br-none shadow-[0px_4px_13px_0px_rgba(0,0,0,0.15)] w-full max-w-full">
+        <div className="bg-white box-border flex flex-wrap gap-1.5 items-center justify-between p-3 lg:p-2.5 relative rounded-[16px] lg:rounded-tl-[16px] lg:rounded-tr-none lg:rounded-bl-[16px] lg:rounded-br-none shadow-[0px_4px_13px_0px_rgba(0,0,0,0.15)] w-full max-w-full">
           {/* Figma */}
           <div className="bg-gray-700 flex items-center justify-center p-1.5 relative rounded-[10px] shadow-[0px_1px_2px_0px_rgba(0,0,0,0.3),0px_1px_3px_1px_rgba(0,0,0,0.15)] shrink-0 size-10 lg:size-8 overflow-hidden">
             <Image src="/assets/tools/Figma.svg" alt="Figma" width={32} height={32} className="w-5 h-5 lg:w-4 lg:h-4" />

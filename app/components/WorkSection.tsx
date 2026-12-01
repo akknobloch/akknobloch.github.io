@@ -53,7 +53,7 @@ export default function WorkSection({
     >
       <div className="flex flex-col gap-2 w-full pr-[32px] shrink-0">
         <div className="flex items-center justify-between w-full">
-          <h2 className="font-graphik font-medium leading-[0] not-italic relative shrink-0 text-[24px] text-black tracking-[-0.36px] m-0">
+          <h2 className="font-graphik font-medium leading-[0] not-italic relative min-w-0 text-[24px] text-black tracking-[-0.36px] m-0">
             <span className="leading-[32px]">{title}</span>
           </h2>
           {workUrl && (

@@ -33,7 +33,7 @@ export default function WebDesignPage() {
   return (
     <>
       <Navigation activeTab="web-design" />
-      <main className="mx-auto max-w-6xl px-5 pb-16 pt-28 text-custom-text sm:px-8">
+      <main className="mx-auto max-w-6xl px-5 pb-16 pt-32 sm:pt-28 text-custom-text sm:px-8">
         <header className="rounded-[32px] bg-[#edf2ec] px-6 py-12 sm:p-14">
           <p className="mb-5 text-sm font-medium">Austin Knobloch · Independent web designer</p>
           <h1 className="max-w-3xl text-4xl font-medium leading-tight tracking-tight sm:text-6xl">
@@ -58,7 +58,7 @@ export default function WebDesignPage() {
             ))}
           </div>
         </section>
-        <section id="contact" className="scroll-mt-24 rounded-[32px] bg-custom-gray p-7 sm:p-12">
+        <section id="contact" className="scroll-mt-32 rounded-[32px] bg-custom-gray p-7 sm:p-12">
           <h2 className="text-3xl font-medium tracking-tight">What does your website need to do?</h2>
           <p className="mt-4 max-w-2xl leading-relaxed">I can help plan the pages, design and build the site, and handle hosting and updates after launch. Send me your current website if you have one, and tell me what you’d like customers to find or do more easily.</p>
           <a href="mailto:akknobloch3@gmail.com?subject=Website%20project" className="mt-5 inline-block font-medium underline underline-offset-4">Email Austin about a website</a>

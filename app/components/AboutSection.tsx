@@ -66,16 +66,16 @@ export default function AboutSection() {
 
   return (
     <div 
-      className="bg-[#f7f7f9] box-border flex flex-col gap-4 items-center justify-start overflow-clip pt-[32px] px-[32px] relative rounded-[32px] h-full min-h-[250px] lg:min-h-0 w-full"
+      className="bg-[#f7f7f9] box-border flex flex-col gap-4 items-center justify-start overflow-clip pt-6 px-5 sm:pt-8 sm:px-8 relative rounded-[32px] h-full min-h-[250px] lg:min-h-0 w-full"
     >
       <div 
         className="flex flex-col gap-6 w-full"
       >
         <div className="font-graphik font-medium leading-[0] min-w-full not-italic relative shrink-0 text-[32px] text-black tracking-[-0.48px]">
-          <p className="leading-[normal]">A little about me</p>
+          <h1 className="leading-tight">A little about me</h1>
         </div>
         
-        <div className="font-graphik font-normal leading-[32px] not-italic relative text-[#595959] text-[18px] tracking-[-0.27px] w-full">
+        <div className="font-graphik font-normal leading-relaxed not-italic relative text-[#595959] text-base sm:text-lg tracking-[-0.27px] w-full">
           <p className="mb-2">
             I'm a product designer obsessed with how digital experiences work. I download every interesting app (as long as my iPhone storage allows it) just to dissect and learn from their design choices.
           </p>
@@ -112,7 +112,7 @@ export default function AboutSection() {
 
       {/* Golf phone: soft peek at rest, rises + expands on hover. Gradient fade makes the crop feel intentional. */}
       <div
-        className="flex-1 min-h-[180px] lg:min-h-0 w-full relative overflow-hidden cursor-pointer lg:cursor-default"
+        className="flex-1 min-h-[180px] w-full relative overflow-hidden cursor-pointer lg:cursor-default"
         onClick={handleClick}
         onMouseEnter={handleMouseEnter}
         onMouseLeave={handleMouseLeave}

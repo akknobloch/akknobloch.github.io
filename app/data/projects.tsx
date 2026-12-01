@@ -103,7 +103,7 @@ export const projects: Project[] = [
         <p>The complex, detailed charts and dashboards worked great for technical users, but they overwhelmed executives who just needed quick, actionable insights for strategic decisions, not tools for diving deep into data.</p>
         <br />
         <div 
-          className="rounded-2xl p-8 mt-6 flex flex-col items-center justify-center min-h-[400px]"
+          className="rounded-2xl p-4 sm:p-8 mt-6 flex flex-col items-center justify-center sm:min-h-[320px]"
           style={{ background: 'linear-gradient(90deg, rgba(5, 107, 161, 0.20) 0%, rgba(56, 136, 158, 0.20) 50%, rgba(106, 164, 154, 0.20) 100%)' }}
         >
           <img 
