@@ -14,6 +14,7 @@ export default function WorkPage() {
       
       {/* Work Projects */}
       <div className="flex flex-col gap-8 grow items-center max-w-4xl mx-auto px-6 pb-16">
+        <h1 className="self-start text-3xl font-medium tracking-tight sm:text-4xl">Product Design</h1>
         {projects.map((project) => (
           <WorkProject
             key={project.id}

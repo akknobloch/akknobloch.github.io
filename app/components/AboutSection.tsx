@@ -1,6 +1,7 @@
 'use client'
 
 import { useState, useRef, useEffect } from 'react'
+import Link from 'next/link'
 import GolfDashboard from './GolfDashboard'
 
 export default function AboutSection() {
@@ -80,6 +81,9 @@ export default function AboutSection() {
           </p>
           <p className="mb-2">
             My favorite part is building something that genuinely improves people's lives. Nothing beats hearing that your design saved someone time or reduced their stress.
+          </p>
+          <p className="mb-2">
+            I also <Link href="/web-design/" className="underline underline-offset-4 hover:text-black">design websites for small businesses around Peoria</Link>.
           </p>
           <p className="mb-4">
             When I'm not designing, I'm outside with my family or getting a round of golf in.
