@@ -1,24 +1,18 @@
 import Link from 'next/link'
 
-const tabs = [
-  { id: 'about', label: 'About', href: '/' },
-  { id: 'web-design', label: 'Web Design', href: '/web-design/' },
-]
-
 export default function Navigation({ activeTab = 'about' }: { activeTab?: string }) {
+  const tabStyle = (id: string) =>
+    `relative flex min-h-11 items-center justify-center whitespace-nowrap rounded-full px-4 text-sm sm:text-base ${activeTab === id ? 'bg-custom-gray text-custom-text' : 'text-custom-text-muted hover:bg-gray-50'}`
+
   return (
-    <nav aria-label="Main navigation" className="fixed left-1/2 top-2 z-50 flex -translate-x-1/2 flex-col items-center gap-1 sm:top-6 sm:flex-row sm:gap-0 sm:rounded-full sm:border sm:bg-white sm:p-1 sm:shadow-lg">
-      <Link href="/" aria-label="Austin Knobloch home" className="flex h-11 w-11 shrink-0 items-center justify-center rounded-full bg-white">
-        <img src="/assets/logo.svg" alt="" width="34" height="30" />
-      </Link>
-      <div className="flex items-center rounded-full border bg-white p-1 shadow-lg sm:contents">
-        {tabs.map(({ id, label, href }) => (
-          <Link key={id} href={href} aria-current={activeTab === id ? 'page' : undefined}
-            className={`inline-flex min-h-[44px] items-center whitespace-nowrap rounded-full px-2.5 py-2 text-sm sm:px-6 sm:text-base ${activeTab === id ? 'bg-custom-gray text-custom-text' : 'text-custom-text-muted hover:bg-gray-50'}`}>
-            {label}
-          </Link>
-        ))}
-      </div>
-    </nav>
+    <header className="flex justify-center px-4 pb-6 pt-2 sm:pb-9 sm:pt-6">
+      <nav aria-label="Main navigation" className="relative isolate grid grid-cols-2 gap-y-2 px-1 pb-1 before:absolute before:inset-x-0 before:bottom-0 before:-z-10 before:h-[52px] before:rounded-full before:border before:bg-white before:shadow-md sm:grid-cols-[1fr_auto_1fr] sm:items-center sm:gap-1 sm:p-1 sm:before:h-full">
+        <Link href="/" aria-current={activeTab === 'about' ? 'page' : undefined} className={tabStyle('about')}>About</Link>
+        <Link href="/" aria-label="Austin Knobloch home" className="col-span-2 row-start-1 mx-auto flex h-11 w-11 items-center justify-center rounded-full sm:col-span-1 sm:col-start-2">
+          <img src="/assets/logo.svg" alt="" width="34" height="30" />
+        </Link>
+        <Link href="/web-design/" aria-current={activeTab === 'web-design' ? 'page' : undefined} className={tabStyle('web-design')}>Web Design</Link>
+      </nav>
+    </header>
   )
 }

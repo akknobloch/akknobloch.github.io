@@ -31,7 +31,7 @@ export default function WebDesignPage() {
   return (
     <>
       <Navigation activeTab="web-design" />
-      <main className="mx-auto max-w-6xl px-5 pb-16 pt-32 sm:pt-28 text-custom-text sm:px-8">
+      <main className="mx-auto max-w-6xl px-5 pb-16 text-custom-text sm:px-8">
         <header className="rounded-[32px] bg-[#edf2ec] px-6 py-12 sm:p-14">
           <p className="mb-5 text-sm font-medium">Austin Knobloch · Independent web designer</p>
           <h1 className="max-w-3xl text-4xl font-medium leading-tight tracking-tight sm:text-6xl">
@@ -60,7 +60,7 @@ export default function WebDesignPage() {
           </dl>
         </section>
         <section aria-labelledby="client-work" className="border-t border-gray-200 py-10 sm:py-12">
-          <h2 id="client-work" className="scroll-mt-32 mb-6 text-3xl font-medium tracking-tight">Local businesses I’ve designed for</h2>
+          <h2 id="client-work" className="scroll-mt-6 mb-6 text-3xl font-medium tracking-tight">Local businesses I’ve designed for</h2>
           <div className="grid gap-7 md:grid-cols-3">
             {projects.map(project => (
               <article key={project.domain}>
@@ -73,7 +73,7 @@ export default function WebDesignPage() {
             ))}
           </div>
         </section>
-        <section id="contact" className="scroll-mt-32 rounded-[32px] bg-custom-gray p-7 sm:p-12">
+        <section id="contact" className="scroll-mt-6 rounded-[32px] bg-custom-gray p-7 sm:p-12">
           <h2 className="text-3xl font-medium tracking-tight">What do you have in mind?</h2>
           <p className="mt-4 max-w-2xl leading-relaxed">Tell me a little about your business and what you’d like help with. If you already have a website, send me the link so I can take a look.</p>
           <a href="mailto:akknobloch3@gmail.com?subject=Website%20project" className="mt-5 inline-block font-medium underline underline-offset-4">Email me about your website</a>
