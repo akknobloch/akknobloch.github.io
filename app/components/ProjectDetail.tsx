@@ -21,14 +21,14 @@ export default function ProjectDetail({ projectId }: ProjectDetailProps) {
       <Navigation activeTab="work" />
       
       {/* Main Content */}
-      <div className="max-w-4xl mx-auto px-6 pt-32 pb-16">
+      <main className="max-w-4xl mx-auto px-5 pt-32 pb-16 sm:px-8 sm:pt-28">
         {/* Project Title */}
-        <h1 className="font-graphik text-[48px] font-semibold text-black mb-6 tracking-tight antialiased">
+        <h1 className="font-graphik text-4xl leading-tight sm:text-6xl font-medium text-black mb-6 tracking-tight antialiased">
           {project.title}
         </h1>
         
         {/* Tags */}
-        <div className="flex gap-3 mb-12">
+        <div className="flex flex-wrap gap-2 mb-8">
           {project.tags.map((tag, index) => (
             <span 
               key={index}
@@ -41,7 +41,7 @@ export default function ProjectDetail({ projectId }: ProjectDetailProps) {
         
         {/* Project Image */}
         <div 
-          className="rounded-2xl p-8 mb-12 flex items-center justify-center min-h-[400px]"
+          className="rounded-2xl p-4 sm:p-8 mb-10 flex items-center justify-center sm:min-h-[320px]"
           style={{ background: 'linear-gradient(90deg, rgba(5, 107, 161, 0.20) 0%, rgba(56, 136, 158, 0.20) 50%, rgba(106, 164, 154, 0.20) 100%)' }}
         >
           {project.detailImageSrc ? (
@@ -63,8 +63,8 @@ export default function ProjectDetail({ projectId }: ProjectDetailProps) {
         
         {/* Overview */}
         <div className="mb-12">
-          <h2 className="font-graphik text-[32px] font-semibold text-black mb-4 antialiased">Overview</h2>
-          <div className="font-graphik font-normal text-[20px] text-[#595959] leading-relaxed space-y-4 antialiased">
+          <h2 className="font-graphik text-2xl sm:text-3xl tracking-tight font-medium text-black mb-4 antialiased">Overview</h2>
+          <div className="font-graphik font-normal text-base sm:text-lg text-[#595959] leading-relaxed space-y-4 antialiased">
             {project.overview}
           </div>
         </div>
@@ -72,23 +72,23 @@ export default function ProjectDetail({ projectId }: ProjectDetailProps) {
         {/* Project Summary */}
         <div className="space-y-8 mb-12">
           <div>
-            <h2 className="font-graphik text-[32px] font-semibold text-black mb-4 antialiased">Project Summary</h2>
+            <h2 className="font-graphik text-2xl sm:text-3xl tracking-tight font-medium text-black mb-4 antialiased">Project Summary</h2>
             <div className="space-y-10">
               <div>
-                <h3 className="font-graphik text-[24px] font-medium text-black mb-2 antialiased">Challenge</h3>
-                <div className="font-graphik font-normal text-[20px] text-[#595959] leading-relaxed space-y-4 antialiased">{project.challenge}</div>
+                <h3 className="font-graphik text-xl sm:text-2xl font-medium text-black mb-2 antialiased">Challenge</h3>
+                <div className="font-graphik font-normal text-base sm:text-lg text-[#595959] leading-relaxed space-y-4 antialiased">{project.challenge}</div>
               </div>
               <div>
-                <h3 className="font-graphik text-[24px] font-medium text-black mb-2 antialiased">Approach</h3>
-                <div className="font-graphik font-normal text-[20px] text-[#595959] leading-relaxed space-y-4 antialiased">{project.approach}</div>
+                <h3 className="font-graphik text-xl sm:text-2xl font-medium text-black mb-2 antialiased">Approach</h3>
+                <div className="font-graphik font-normal text-base sm:text-lg text-[#595959] leading-relaxed space-y-4 antialiased">{project.approach}</div>
               </div>
               <div>
-                <h3 className="font-graphik text-[24px] font-medium text-black mb-2 antialiased">Solution</h3>
-                <div className="font-graphik font-normal text-[20px] text-[#595959] leading-relaxed antialiased">{project.solution}</div>
+                <h3 className="font-graphik text-xl sm:text-2xl font-medium text-black mb-2 antialiased">Solution</h3>
+                <div className="font-graphik font-normal text-base sm:text-lg text-[#595959] leading-relaxed antialiased">{project.solution}</div>
               </div>
               <div>
-                <h3 className="font-graphik text-[24px] font-medium text-black mb-2 antialiased">Impact & Learnings</h3>
-                <div className="font-graphik font-normal text-[20px] text-[#595959] leading-relaxed antialiased">{project.impactDetails}</div>
+                <h3 className="font-graphik text-xl sm:text-2xl font-medium text-black mb-2 antialiased">Impact & Learnings</h3>
+                <div className="font-graphik font-normal text-base sm:text-lg text-[#595959] leading-relaxed antialiased">{project.impactDetails}</div>
               </div>
             </div>
           </div>
@@ -96,23 +96,23 @@ export default function ProjectDetail({ projectId }: ProjectDetailProps) {
         
         {/* Project Details */}
         <div>
-          <h2 className="font-graphik text-[32px] font-semibold text-black mb-6 antialiased">Project Details</h2>
+          <h2 className="font-graphik text-2xl sm:text-3xl tracking-tight font-medium text-black mb-6 antialiased">Project Details</h2>
           <div className="space-y-4">
             <div>
-              <span className="font-graphik font-medium text-black text-[20px] antialiased">Who: </span>
-              <span className="font-graphik font-normal text-[20px] text-[#595959] antialiased">{project.details.who}</span>
+              <span className="font-graphik font-medium text-black text-base sm:text-lg antialiased">Who: </span>
+              <span className="font-graphik font-normal text-base sm:text-lg text-[#595959] antialiased">{project.details.who}</span>
             </div>
             <div>
-              <span className="font-graphik font-medium text-black text-[20px] antialiased">How Long: </span>
-              <span className="font-graphik font-normal text-[20px] text-[#595959] antialiased">{project.details.howLong}</span>
+              <span className="font-graphik font-medium text-black text-base sm:text-lg antialiased">How Long: </span>
+              <span className="font-graphik font-normal text-base sm:text-lg text-[#595959] antialiased">{project.details.howLong}</span>
             </div>
             <div>
-              <span className="font-graphik font-medium text-black text-[20px] antialiased">What Tools: </span>
-              <span className="font-graphik font-normal text-[20px] text-[#595959] antialiased">{project.details.tools}</span>
+              <span className="font-graphik font-medium text-black text-base sm:text-lg antialiased">What Tools: </span>
+              <span className="font-graphik font-normal text-base sm:text-lg text-[#595959] antialiased">{project.details.tools}</span>
             </div>
           </div>
         </div>
-      </div>
+      </main>
     </div>
   )
 }
