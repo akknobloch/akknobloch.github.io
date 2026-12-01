@@ -1,21 +1,19 @@
-import type { Metadata } from 'next'
+import { shareMetadata } from '../shareMetadata'
 import Navigation from '../components/Navigation'
 
-const title = 'Small Business Web Design in Peoria, IL | Austin Knobloch'
-const description = 'Need a new website or a refresh? I design websites for Peoria-area small businesses and help with hosting and updates. See examples of my work.'
-const url = 'https://aknobloch.com/web-design/'
-
-export const metadata: Metadata = {
-  title, description,
-  alternates: { canonical: url },
-  openGraph: { title, description, url, type: 'website' },
-}
+export const metadata = shareMetadata(
+  '/web-design/',
+  'Small Business Web Design in Peoria, IL | Austin Knobloch',
+  'Need a new website or a refresh? See local websites I’ve built and how I can help with design, hosting, and updates.',
+  'web-design',
+  'Web design for small businesses in Peoria, Illinois, with a preview of the Anchored Plumbing website',
+)
 
 const projects = [
   {
     name: 'Anchored Plumbing & Backflow', domain: 'anchoredpandb.com',
     image: 'anchoredpandb',
-    description: 'Homeowners can check which plumbing services Clayton offers and call him directly from their phone.',
+    description: 'Homeowners can look through photos of Clayton’s plumbing work and tap to call him about their own project.',
   },
   {
     name: 'Rock Solid Inspections', domain: 'rocksolidinspections.com',

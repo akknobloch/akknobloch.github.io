@@ -1,11 +1,13 @@
-import type { Metadata } from 'next'
+import { shareMetadata } from './shareMetadata'
 import PortfolioPage from './components/PortfolioPage'
 
-export const metadata: Metadata = {
-  title: 'Austin Knobloch | Independent Web Designer in Peoria, IL',
-  alternates: { canonical: 'https://aknobloch.com/' },
-  description: 'Meet Austin Knobloch, a Peoria-area web designer building websites for small businesses. Explore client work and get in touch about your website.',
-}
+export const metadata = shareMetadata(
+  '/',
+  'Austin Knobloch | Independent Web Designer in Peoria, IL',
+  'I design websites for small businesses around Peoria. Get to know me and see the site I built for Anchored Plumbing & Backflow.',
+  'about',
+  'Austin Knobloch, independent web designer in Peoria, Illinois',
+)
 
 export default function Home() {
   return <PortfolioPage />
