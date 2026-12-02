@@ -4,7 +4,7 @@ import PortfolioPage from './components/PortfolioPage'
 export const metadata = shareMetadata(
   '/',
   'Austin Knobloch | Independent Web Designer in Peoria, IL',
-  'I design websites for small businesses around Peoria. Get to know me and see the site I built for Anchored Plumbing & Backflow.',
+  'Meet Austin Knobloch, a UX designer in the Peoria area who designs software for the trucking industry and builds websites for local businesses.',
   'about',
   'Austin Knobloch, independent web designer in Peoria, Illinois',
 )
