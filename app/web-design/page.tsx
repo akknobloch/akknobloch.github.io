@@ -43,7 +43,7 @@ const services = [
   {
     title: 'Hosting and updates',
     icon: Server,
-    description: 'I can host your site and help after launch when you need to change a service, swap photos, or add a page.',
+    description: 'I can host your site and handle updates after launch. If you’d like to make changes yourself, I can set up a simple editor for updating services, photos, and text.',
   },
 ]
 
@@ -99,7 +99,7 @@ export default function WebDesignPage() {
         </section>
         <section id="contact" className="scroll-mt-6 rounded-[32px] bg-custom-gray p-7 sm:p-12">
           <h2 className="text-3xl font-medium tracking-tight">What do you have in mind?</h2>
-          <p className="mt-4 max-w-2xl leading-relaxed">Tell me a little about your business and what you’d like help with. If you already have a website, send me the link so I can take a look.</p>
+          <p className="mt-4 max-w-2xl leading-relaxed">Tell me what you need and share your current site if you have one. I’ll put together a quote that breaks out the design cost and ongoing hosting so you know what to budget.</p>
           <a href="mailto:akknobloch3@gmail.com?subject=Website%20project" className="mt-5 inline-block font-medium underline underline-offset-4">Email me about your website</a>
         </section>
       </main>
