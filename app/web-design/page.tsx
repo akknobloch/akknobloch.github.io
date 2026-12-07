@@ -43,7 +43,7 @@ const services = [
   {
     title: 'Hosting and updates',
     icon: Server,
-    description: 'I can host your site and help after launch when you need to change a service, swap photos, or add a page.',
+    description: 'I can host your site and handle updates after launch. If you’d like to make changes yourself, I can set up a simple editor for updating services, photos, and text.',
   },
 ]
 
