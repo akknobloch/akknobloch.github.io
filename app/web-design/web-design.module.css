@@ -1,0 +1,40 @@
+.projectLink {
+  --preview-shadow: 0 12px 24px -12px rgb(36 55 44 / 42%);
+  --preview-ease: cubic-bezier(0.22, 1, 0.36, 1);
+}
+
+.projectLink:focus-visible .preview {
+  border-color: #6f8274;
+  box-shadow: var(--preview-shadow);
+}
+
+@media (hover: hover) and (pointer: fine) {
+  .projectLink:hover .preview {
+    border-color: #6f8274;
+    box-shadow: var(--preview-shadow);
+  }
+}
+
+@media (prefers-reduced-motion: no-preference) {
+  .preview {
+    transition: border-color 220ms ease, box-shadow 300ms var(--preview-ease);
+  }
+
+  .previewImage {
+    transition: transform 420ms var(--preview-ease);
+  }
+
+  .projectArrow {
+    transition: transform 260ms var(--preview-ease);
+  }
+}
+
+@media (hover: hover) and (pointer: fine) and (prefers-reduced-motion: no-preference) {
+  .projectLink:hover .previewImage {
+    transform: scale(1.045);
+  }
+
+  .projectLink:hover .projectArrow {
+    transform: translate(3px, -3px);
+  }
+}

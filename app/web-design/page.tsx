@@ -1,5 +1,7 @@
+import { ArrowUpRight, PanelsTopLeft, RefreshCw, Server } from 'lucide-react'
 import { shareMetadata } from '../shareMetadata'
 import Navigation from '../components/Navigation'
+import styles from './web-design.module.css'
 
 export const metadata = shareMetadata(
   '/web-design/',
@@ -27,6 +29,24 @@ const projects = [
   },
 ]
 
+const services = [
+  {
+    title: 'New websites',
+    icon: PanelsTopLeft,
+    description: 'We’ll work out which pages you need. I’ll design and build a site that’s easy to use on a phone.',
+  },
+  {
+    title: 'Website refreshes',
+    icon: RefreshCw,
+    description: 'If you already have a site, we can keep what works and update the parts that no longer fit your business.',
+  },
+  {
+    title: 'Hosting and updates',
+    icon: Server,
+    description: 'I can host your site and help after launch when you need to change a service, swap photos, or add a page.',
+  },
+]
+
 export default function WebDesignPage() {
   return (
     <>
@@ -45,18 +65,17 @@ export default function WebDesignPage() {
         <section aria-labelledby="services" className="py-10 sm:py-12">
           <h2 id="services" className="mb-5 text-3xl font-medium tracking-tight">How I can help</h2>
           <dl className="grid gap-5 md:grid-cols-3 md:gap-7">
-            <div>
-              <dt className="text-lg font-medium">New websites</dt>
-              <dd className="mt-1 leading-relaxed text-custom-text-muted">We’ll work out which pages you need. I’ll design and build a site that’s easy to use on a phone.</dd>
-            </div>
-            <div>
-              <dt className="text-lg font-medium">Website refreshes</dt>
-              <dd className="mt-1 leading-relaxed text-custom-text-muted">If you already have a site, we can keep what works and update the parts that no longer fit your business.</dd>
-            </div>
-            <div>
-              <dt className="text-lg font-medium">Hosting and updates</dt>
-              <dd className="mt-1 leading-relaxed text-custom-text-muted">I can host your site and help after launch when you need to change a service, swap photos, or add a page.</dd>
-            </div>
+            {services.map(({ title, icon: Icon, description }) => (
+              <div key={title}>
+                <dt className="flex items-center gap-3 text-lg font-medium">
+                  <span className="inline-flex h-10 w-10 shrink-0 items-center justify-center rounded-xl bg-[#edf2ec] text-[#24372c]" aria-hidden="true">
+                    <Icon className="h-5 w-5" strokeWidth={1.75} />
+                  </span>
+                  {title}
+                </dt>
+                <dd className="mt-2 leading-relaxed text-custom-text-muted">{description}</dd>
+              </div>
+            ))}
           </dl>
         </section>
         <section aria-labelledby="client-work" className="border-t border-gray-200 py-10 sm:py-12">
@@ -64,9 +83,14 @@ export default function WebDesignPage() {
           <div className="grid gap-7 md:grid-cols-3">
             {projects.map(project => (
               <article key={project.domain}>
-                <a href={`https://${project.domain}/`} className="group block">
-                  <img src={`/assets/web-design/${project.image}.webp`} width="960" height="615" loading="lazy" alt="" className="w-full rounded-2xl border border-gray-200" />
-                  <h3 className="mt-4 text-xl font-medium group-hover:underline">{project.name} <span aria-hidden="true">↗</span></h3>
+                <a href={`https://${project.domain}/`} className={`${styles.projectLink} group block rounded-2xl focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-[#24372c]`}>
+                  <div className={`${styles.preview} overflow-hidden rounded-2xl border border-gray-200`}>
+                    <img src={`/assets/web-design/${project.image}.webp`} width="960" height="615" loading="lazy" alt="" className={`${styles.previewImage} w-full`} />
+                  </div>
+                  <h3 className="mt-4 text-xl font-medium group-hover:underline group-focus-visible:underline">
+                    {project.name}{' '}
+                    <ArrowUpRight aria-hidden="true" className={`${styles.projectArrow} inline-block h-4 w-4 align-[-0.075em] text-[#24372c]`} />
+                  </h3>
                 </a>
                 <p className="mt-2 leading-relaxed text-custom-text-muted">{project.description}</p>
               </article>
