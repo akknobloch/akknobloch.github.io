@@ -9,7 +9,7 @@ export default function AboutSection() {
       </div>
       <div className="mt-5 space-y-4 leading-relaxed text-custom-text-muted sm:text-lg">
         <p>I’m a UX designer in the Peoria area. In my day job, I design software that’s easier for people in trucking to use. I bring that same approach to the websites I build for local businesses, helping their customers find what they need and get in touch.</p>
-        <p>Away from my desk, I like camping with my family and getting in a round of golf when I can. I’ll happily play or watch just about any sport.</p>
+        <p>My favorite ways to spend a weekend are camping with my family or playing a round of golf.</p>
       </div>
       <Link href="/web-design/#contact" className="mt-6 inline-flex rounded-full bg-[#24372c] px-5 py-3 font-medium text-white hover:bg-black">Get in touch</Link>
     </section>
